@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "NotebookEdit",
+      "WebFetch",
+      "mcp__Revit",
+      "mcp__mcp-server-for-revit",
+      "mcp__plugin_github_github",
+      "mcp__claude-artifacts",
+      "mcp__claude_ai_Claude_Docs",
+      "mcp__claude_ai_Claude_Data",
+      "mcp__claude_ai_Meetings",
+      "mcp__claude_ai_Asana",
+      "mcp__claude_ai_Atlassian",
+      "mcp__claude_ai_Box",
+      "mcp__claude_ai_Canva",
+      "mcp__claude_ai_Figma",
+      "mcp__claude_ai_Gmail",
+      "mcp__claude_ai_Google_Calendar",
+      "mcp__claude_ai_Google_Docs",
+      "mcp__claude_ai_Google_Drive",
+      "mcp__claude_ai_Google_Sheets",
+      "mcp__claude_ai_Google_Slides",
+      "mcp__claude_ai_HubSpot",
+      "mcp__claude_ai_Intercom",
+      "mcp__claude_ai_Linear",
+      "mcp__claude_ai_Nonica",
+      "mcp__claude_ai_Notion",
+      "mcp__claude_ai_Slack",
+      "mcp__claude_ai_monday_com"
+    ]
+  }
+}
