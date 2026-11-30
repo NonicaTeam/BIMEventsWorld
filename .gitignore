@@ -28,8 +28,9 @@ pnpm-debug.log*
 .wrangler/
 wrangler.toml
 
-# claude code
-.claude/
+# claude code: settings.json is shared with the repo, everything else (settings.local.json) stays private
+.claude/*
+!.claude/settings.json
 
 # OS files
 .DS_Store
