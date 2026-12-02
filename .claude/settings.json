@@ -1,12 +1,13 @@
 {
   "permissions": {
-    "ask": [
+    "allow": [
       "Bash",
       "PowerShell",
       "Edit",
       "Write",
       "NotebookEdit",
       "WebFetch",
+      "WebSearch",
       "mcp__Revit",
       "mcp__mcp-server-for-revit",
       "mcp__plugin_github_github",
