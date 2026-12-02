@@ -1101,6 +1101,20 @@
     "emoji": "🇳🇿"
   },
   {
+    "id": "budma-2027-poznan",
+    "name": "BUDMA 2027",
+    "city": "Poznań",
+    "country": "Poland",
+    "countryCode": "PL",
+    "lat": 52.4064,
+    "lng": 16.9252,
+    "startDate": "2027-01-26",
+    "endDate": "2027-01-29",
+    "mode": "in-person",
+    "url": "https://www.budma.pl/en/",
+    "emoji": "🇵🇱"
+  },
+  {
     "id": "builtworlds-ai-ml-2027-austin",
     "name": "BuiltWorlds AI/ML Conference 2027",
     "city": "Austin",
@@ -1415,6 +1429,20 @@
     "emoji": "🇩🇪"
   },
   {
+    "id": "big-5-construct-egypt-2027-cairo",
+    "name": "Big 5 Construct Egypt 2027",
+    "city": "Cairo",
+    "country": "Egypt",
+    "countryCode": "EG",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-16",
+    "mode": "in-person",
+    "url": "https://www.big5constructegypt.com/",
+    "emoji": "🇪🇬"
+  },
+  {
     "id": "fachtagung-digitale-transformation-zurich-2027",
     "name": "Fachtagung Digitale Transformation in der Bau- & Immobilienbranche",
     "city": "Zürich",
@@ -1443,6 +1471,20 @@
     "emoji": "🇺🇸"
   },
   {
+    "id": "japan-build-osaka-2027",
+    "name": "JAPAN BUILD OSAKA 2027",
+    "city": "Osaka",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 34.6937,
+    "lng": 135.5023,
+    "startDate": "2027-08-25",
+    "endDate": "2027-08-27",
+    "mode": "in-person",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "emoji": "🇯🇵"
+  },
+  {
     "id": "autodesk-university-2027",
     "name": "Autodesk University",
     "city": "Las Vegas",
@@ -1469,6 +1511,20 @@
     "mode": "in-person",
     "url": "https://bimworld-cph.com/",
     "emoji": "🇩🇰"
+  },
+  {
+    "id": "uk-construction-week-birmingham-2027",
+    "name": "UK Construction Week Birmingham 2027",
+    "city": "Birmingham",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "lat": 52.4862,
+    "lng": -1.8904,
+    "startDate": "2027-09-28",
+    "endDate": "2027-09-30",
+    "mode": "in-person",
+    "url": "https://ukconstructionweek.com/register-interest-bham",
+    "emoji": "🇬🇧"
   },
   {
     "id": "digital-construction-day-2027-brussels",
